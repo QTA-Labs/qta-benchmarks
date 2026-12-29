@@ -1,0 +1,21 @@
+# QTA Benchmarks
+
+Run a local baseline on two synthetic five-qubit circuits using a line
+and a ring. Place a checkout of qta-sdk beside this directory. In a clean
+Python 3.12 virtual environment run
+
+```sh
+python -m pip install ../qta-sdk 'qiskit==2.5.2'
+python -m unittest
+python compare.py trials.csv
+```
+
+Choose a fresh CSV path. Each group uses O3 with seeds 0 through 3.
+The report records all candidates, ordered by seed. The winner minimizes
+CX count, then depth, then seed. The compiled winner is checked up to global
+phase with the initial and final layouts taken into account. This full
+operator check is intended only for small circuits.
+
+The batch time in nanoseconds is repeated for each seed of the same group.
+It excludes verification. These cases test correctness and reporting.
+They do not measure an advantage over O3 or physical processor performance.
