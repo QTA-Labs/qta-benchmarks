@@ -19,3 +19,7 @@ operator check is intended only for small circuits.
 The batch time in nanoseconds is repeated for each seed of the same group.
 It excludes verification. These cases test correctness and reporting.
 They do not measure an advantage over O3 or physical processor performance.
+
+## License
+
+[Apache License 2.0](LICENSE)
