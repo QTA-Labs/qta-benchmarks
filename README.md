@@ -23,3 +23,12 @@ They do not measure an advantage over O3 or physical processor performance.
 ## License
 
 [Apache License 2.0](LICENSE)
+
+## Scaling checks
+
+Use `scale.network(n)` to build a sparse CX circuit with offsets 1, 3 and 2.
+Pass it and its compiled circuit to `scale.equivalent(source, routed)`.
+This compares Clifford tableaux up to global phase, using input and output
+layouts separately. It requires equal widths and Clifford operations.
+Run `python -m unittest test_scale` for a small operator cross-check and a
+deliberate phase error. Suggested widths are 8, 16, 32, 64 and 127.
