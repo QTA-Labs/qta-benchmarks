@@ -1,5 +1,13 @@
 # QTA Benchmarks
 
+[![Checks](https://github.com/QTA-Labs/qta-benchmarks/actions/workflows/checks.yml/badge.svg)](https://github.com/QTA-Labs/qta-benchmarks/actions/workflows/checks.yml)
+
+Reproduce a routing comparison and inspect every candidate in a CSV file. Check the winning circuits against the original operators.
+
+[Try Studio](https://qta-labs.github.io/qta-studio/) · [SDK](https://github.com/QTA-Labs/qta-sdk) · [Benchmarks](https://github.com/QTA-Labs/qta-benchmarks) · [Ask a question](https://github.com/QTA-Labs/qta-studio/discussions)
+
+## Quick start
+
 Run a local baseline on two synthetic five-qubit circuits using a line
 and a ring. Place a checkout of qta-sdk beside this directory. In a clean
 Python 3.12 virtual environment run
